@@ -1,0 +1,6 @@
+Now that we understand what the % symbols mean, let's revisit the access logs. If we look at the requests, we can easily see that there are readable words such as "UNION", "SELECT", "AND", 
+and "CHR" next to the % symbols. As these are specific words belonging to SQL, we can see that we are facing an SQL injection attack.
+
+To protect our eyes, let's make the investigation a bit easier :) 
+You can search with the keywords " Online URL Decoder " to find web applications that automatically decode URLs for you.
+To make it easier to read these access logs, we'll get help from these web applications, so we don't have to strain our eyes.
