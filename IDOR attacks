@@ -1,0 +1,45 @@
+Detecting IDOR Attacks
+IDOR attacks are harder to detect than other attacks. This is because it does not have certain payloads such as SQL injection and XSS.
+
+HTTP responses would help identify IDOR attacks. However, HTTP responses are not logged for several reasons. This makes it more difficult to identify IDOR attacks.
+
+A number of methods can be used to identify IDOR attacks. These are:
+
+Check all parameters: An IDOR vulnerability can occur in any parameter. Therefore, do not forget to check all parameters.
+Look at the number of requests made to the same page: When attackers discover an IDOR vulnerability, they usually want to
+access the information of all the other users, so they typically perform a brute-force attack.
+
+This is why you may see many requests for the same page from one source.
+Try to find a pattern: Attackers will plan a brute-force attack to reach all objects. 
+
+Since they will be performing the attack on successive and predictable values, such as whole numbers, 
+you can try to find a pattern in the requests you see. For example, if you see requests like id=1, id=2, id=3, you might be suspicious.
+
+
+Question: What is the IP address of the attacker who carried out the IDOR attack?
+
+File Password: access
+
+192.168.31.174
+
+
+What is the date when the attack started?
+
+Answer Format: 01/Mar/2022:12:00:00
+
+01/Mar/2022:11:42:32
+
+
+Was the attack successful?
+
+Answer Format: Y/N
+
+Y
+
+
+Was the attack carried out by an automated tool?
+
+Answer Format: Y/N
+
+N
+
