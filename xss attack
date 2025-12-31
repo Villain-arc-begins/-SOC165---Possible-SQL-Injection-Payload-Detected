@@ -1,0 +1,42 @@
+The easiest way to detect XSS attacks is to look for keywords such as "alert" and "script" that are commonly used in XSS payloads.
+Look for keywords: The easiest way to detect XSS attacks is to look for keywords such as "alert" and "script" that are commonly used in XSS payloads.
+
+Types of XSS
+There are 3 types of XSS. These are:
+
+Reflected XSS (Non-Persistent): This is a non-persistent type of XSS where the XSS payload must be present in the request. 
+It is the most common type of XSS.
+
+Stored XSS (Persistent): This type of XSS is where the attacker can permanently upload the XSS payload to the web application. 
+Compared to other types, Stored XSS is the most dangerous type of XSS.
+
+DOM Based XSS: DOM Based XSS is an XSS attack where the attack payload is executed as a result of modifying the 
+DOM "environment" in the victim's browser used by the original client-side script so that the client-side code runs in an "unexpected" manner. (OWASP)
+
+Correct
+
+Note: Use the "/root/Desktop/QuestionFiles/XSS_Web_Attacks.rar" file for solving the questions below.
+
+Question: What is the start date of the XSS attack?
+
+File Password: access
+
+Answer Format: 01/Mar/2022:12:00:00
+
+01/Mar/2022:08:53:20
+
+
+What is the IP address of the attacker who performed the XSS attack?
+
+192.168.31.183
+
+Was the XSS attack successful?
+
+Answer Format: Y/N
+Y
+
+
+What is the type of XSS attack? (Reflected, Stored, Dom based)
+
+Reflected
+
