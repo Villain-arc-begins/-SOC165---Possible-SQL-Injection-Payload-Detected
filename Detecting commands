@@ -1,0 +1,30 @@
+Detecting Command Injection Attacks
+I think we all understand the criticality of the command injection vulnerability. If such a critical vulnerability is exploited and goes undetected, the targeted company can lose a great deal of money and reputation.
+
+So how do we detect command injection attacks?
+
+Actually, there is more than one way. These are:
+
+When examining a web request, look at all areas: The command injection vulnerability may be in different areas depending on how the web application works. 
+Therefore, you should check all areas of the web request.
+Look for keywords related to the terminal language: Check the data received from the user for keywords related to terminal commands such as dir, ls, cp, cat, type, etc.
+
+Question: What is the date the command injection attack was initiated?
+
+File Password: access
+
+Answer Format: 01/Mar/2022:12:00:00
+
+01/Mar/2022:09:03:33
+
+
+What is the IP address of the attacker who performed the Command Injection attack?
+
+192.168.31.156
+
+
+Was the Command Injection attack successful?
+
+Answer Format: Y/N
+
+N
