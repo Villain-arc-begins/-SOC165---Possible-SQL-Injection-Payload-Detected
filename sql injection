@@ -4,3 +4,40 @@ and "CHR" next to the % symbols. As these are specific words belonging to SQL, w
 To protect our eyes, let's make the investigation a bit easier :) 
 You can search with the keywords " Online URL Decoder " to find web applications that automatically decode URLs for you.
 To make it easier to read these access logs, we'll get help from these web applications, so we don't have to strain our eyes.
+
+Detecting SQL Injection Attacks
+In the previous section, we discussed what an attacker can do with a SQL injection attack. 
+Each of the results of a SQL Injection mentioned above can cause great damage to an organization, 
+so as SOC analysts we should be able to detect these attacks and take precautions against them.
+
+So how do we detect SQL injection attacks?
+
+There is more than one answer to this question:
+
+When examining a web request, check all areas that come from the user: As SQL injection attacks are not limited to the form areas, you should also check the HTTP request headers such as the "User-Agent".
+Look for SQL keywords: Look for words such as "INSERT", "SELECT", and "WHERE" in the data received from users.
+Check any special characters: Look for apostrophes ('), dashes (-), or parentheses used in SQL or special characters commonly used in SQL attacks in the data received from the user.
+
+Question: What date did the exploitation phase of SQL Injection Attack start?
+
+File Password: access
+
+Answer Format: 01/Jan/2022:12:00:00
+
+01/Mar/2022:08:35:14
+
+
+What is the IP address of the attacker who performed the SQL Injection attack?
+
+192.168.31.167
+
+
+Was the SQL Injection attack successful? (Answer Format: Y/N)
+
+Y
+
+What is the type of SQL Injection attack? (Classic, Blind, Out-of-band)
+
+Classic
+
+
